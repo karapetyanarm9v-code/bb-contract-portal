@@ -1,0 +1,67 @@
+PASS both Squirrel sources compile
+PASS exact 15 percent
+PASS round up crowns
+PASS no zero-fee portal
+PASS minimum 1 percent
+PASS maximum 100 percent
+PASS custom percentage rounded upward
+PASS minimum clamp
+PASS maximum clamp
+PASS invalid setting falls back to default
+PASS delivery popup
+PASS no payment before confirmation
+PASS waits for dialog closure
+PASS delivery teleport
+PASS delivery destination
+PASS delivery single exact payment
+PASS delivery native arrival
+PASS no double consumption
+PASS caravan popup
+PASS waits for dialog closure
+PASS caravan teleport
+PASS caravan and player moved together
+PASS caravan paid once and native arrival
+PASS insufficient funds
+PASS no charge if insufficient
+PASS cancel no charge
+PASS waits for dialog closure
+PASS revalidate money after confirmation
+PASS no movement or charge at changed balance
+PASS waits for dialog closure
+PASS revalidate contract ID
+PASS no charge on changed contract
+PASS waits for dialog closure
+[ARTTP] Portal failed: Mock move failure
+PASS move error handled
+PASS rollback move and money
+PASS stolen goods block
+PASS combat blocks caravan
+PASS special stage blocked
+PASS unrelated contract blocked
+PASS persistent used flag
+PASS no popup from town
+PASS no popup over menu
+PASS live state and weak reference differ by raw identity
+PASS world hotkey recognizes wrapped world state
+PASS purchase dialog shown for wrapped state
+PASS confirmation recognizes wrapped world state
+PASS confirmed wrapped-state portal executes
+PASS wrapped-state portal exact fee
+PASS stale world still rejected
+PASS live slider changes quote
+PASS custom percentage dialog opens
+PASS dialog displays configured percentage
+PASS waits for dialog closure
+PASS custom fee purchase succeeds
+PASS custom fee charged exactly once
+PASS waits for dialog closure
+PASS rate change invalidates pending purchase
+PASS rate change charges nothing
+PASS waits for dialog closure
+PASS rate change rejected even when rounded cost unchanged
+PASS unchanged rounded fee still requires new quote
+All 60 checks passed.
+
+PASS: registration, dependency queue, MSU slider (1–100, default 15), keybind, world-state hooks
+
+PASS 61 fixture checks
