@@ -1,0 +1,17 @@
+name: Validate
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: git clone --depth 1 --branch v0.1.0-beta.1 https://github.com/karapetyanarm9v-code/bb-mod-lab.git /tmp/bb-mod-lab
+      - run: BB_MOD_LAB_PATH=/tmp/bb-mod-lab node test.cjs
+      - run: python3 build.py
